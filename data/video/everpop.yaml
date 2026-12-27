@@ -12,6 +12,7 @@ requires:
   credit_card: false
   phone: false
 tos: ok
+data_use: Raw source videos may be removed 30 days after clipping; generated clips and receipts stay in the account. Google user data is not used to train generalized models.
 affiliation: none
 status: active
 last_verified: '2026-12-26'
@@ -19,5 +20,5 @@ added: '2026-12-26'
 notes: "Submitted by an affiliated contributor. Verified live on everpop.app/pricing on 2026-12-26: first video free with no card, then one free video per month with a small Everpop mark; /verify Shorts checker and /safe-zone tools require no account."
 evidence:
 - url: https://everpop.app/pricing
-  quote: "First video on us · no card · paid plans remove the Everpop mark. Then one free video a month, with a small Everpop mark."
+  quote: "First video on us · no card · paid plans remove the Everpop mark Then one free video a month, with a small Everpop mark"
   checked: '2026-12-26'
